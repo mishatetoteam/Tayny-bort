@@ -1,0 +1,12 @@
+
+{
+  "name": "Тайны борта",
+  "short_name": "Тайны борта",
+  "description": "Онлайн-игра Тайны борта: гости, убийцы, способности и карты.",
+  "start_url": "/Tayny-bort/",
+  "scope": "/Tayny-bort/",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#101018",
+  "theme_color": "#171727"
+}
